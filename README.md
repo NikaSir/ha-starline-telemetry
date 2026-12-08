@@ -70,18 +70,9 @@ Discrete telemetry keeps three states: explicit `true`, explicit `false` and unk
 
 ## Update model
 
-The project uses **commit-based updates from `main`**.
+`main` contains the source accepted through pull requests. The latest published versioned snapshot is the [`0.7.0-beta010` GitHub prerelease](https://github.com/NikaSir/ha-starline-telemetry/releases/tag/0.7.0-beta010). Its tag identifies the source included in that download. For changes merged after publication, such as the Marketplace icon refresh, select the default branch if it is offered by the HACS version selector.
 
-- `main` is the deployment source of truth;
-- changes are validated in a pull request and then merged into `main`;
-- HACS downloads the current selected commit from `main`;
-- GitHub Releases are not used;
-- release tags are not used as the update channel;
-- the `version` field in `manifest.json` is an internal integration version only.
-
-After HACS downloads a changed custom component, restart Home Assistant before testing the new code.
-
-See [`docs/UPDATE_POLICY.md`](docs/UPDATE_POLICY.md) for the repository policy.
+Restart Home Assistant after downloading a changed custom component. See the [update policy](docs/UPDATE_POLICY.md) and [release policy](docs/RELEASES.md) for the download and acceptance steps.
 
 ## Repository checks
 
@@ -102,7 +93,7 @@ enable branch protection or make `validate` a required merge check in GitHub set
 
 ### HACS
 
-Add `https://github.com/NikaSir/ha-starline-telemetry` to HACS as a custom repository with category **Integration**. Download **StarLine Telemetry**, restart Home Assistant, then add it from **Settings → Devices & services → Add integration**. Delivery is commit-based from `main`; GitHub Releases and release tags are not used as the update channel.
+Add `https://github.com/NikaSir/ha-starline-telemetry` to HACS as a custom repository with category **Integration**. To install the published beta, enable prereleases and select [`0.7.0-beta010`](https://github.com/NikaSir/ha-starline-telemetry/releases/tag/0.7.0-beta010) in the version selector. Download **StarLine Telemetry**, restart Home Assistant, then add it from **Settings → Devices & services → Add integration**.
 
 ### Manual
 
@@ -187,7 +178,7 @@ See:
 4. Raw credentials, tokens and coordinates are removed from diagnostics.
 5. Unsupported telemetry is omitted instead of represented as permanent `unavailable` entities.
 6. Dashboard entity binding is registry/contract-driven rather than hard-coded to one installation.
-7. Delivery is commit-based from `main`; GitHub Releases are not part of the update process.
+7. Reviewed changes reach `main` first. Published prereleases keep their original tags and source commits.
 8. The native panel remains read-only even when its compatibility source exposes writable entities.
 9. Event history uses only the official read-only StarLine journal endpoint, under a separate quota ceiling, with Recorder as a state-transition-only fallback.
 10. Corresponding panel typography is never smaller than the official StarLine mobile application reference.
