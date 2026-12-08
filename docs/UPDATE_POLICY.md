@@ -1,12 +1,10 @@
 # Update policy
 
-`ha-starline-telemetry` uses a commit-based update model.
+`ha-starline-telemetry` accepts changes through `main` and also provides manually published GitHub prereleases.
 
 ## Source of truth
 
-The deployment source is the `main` branch.
-
-The project does **not** use GitHub Releases or release tags as an update channel. A successful change is delivered by merging it into `main` after validation.
+`main` contains reviewed source. The [release policy](RELEASES.md#current-repository-state) records the current published beta and its source commit. Installation and device acceptance are recorded separately.
 
 ## Update flow
 
@@ -14,20 +12,14 @@ The project does **not** use GitHub Releases or release tags as an update channe
 2. Open a pull request against `main`.
 3. Require successful HACS validation and hassfest checks.
 4. Merge the pull request, preferably with squash merge.
-5. HACS downloads the selected current commit from `main`.
+5. In HACS, select the exact published tag for a versioned beta. Enable prereleases if the beta is hidden. To test newer source, select the default branch when it is offered by the version selector.
 6. Restart Home Assistant when the changed custom component requires it.
+7. Record the selected version or commit and complete the [acceptance checks](RELEASES.md#acceptance-gate).
 
 ## Version field
 
-`custom_components/starline_telemetry/manifest.json` keeps an internal integration version for diagnostics and compatibility tracking. That version does not imply that a GitHub Release or tag must exist.
+`custom_components/starline_telemetry/manifest.json` records the integration version. Published prereleases identify an exact source commit. Keep their tags available for rollback.
 
-## Prohibited release mechanics
+## Publication
 
-Do not add:
-
-- GitHub Release automation;
-- tag-driven publishing workflows;
-- release archives as the normal HACS delivery path;
-- documentation that instructs users to update from Releases.
-
-If the delivery model is ever changed, this document and the README must be updated in the same pull request.
+Publication is a separate decision after repository checks. The present workflows validate changes and do not publish releases or create tags automatically.
