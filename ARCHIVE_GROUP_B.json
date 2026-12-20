@@ -1,0 +1,292 @@
+{
+  "schema": "nikas-branch-archive-v1",
+  "repository": "NikaSir/ha-starline-telemetry",
+  "created_date": "2026-12-20",
+  "group": "B",
+  "archive_branch": "archive/group-b-2026-12-20",
+  "warning": "Архив исходных Git-коммитов. Не сливать с main. Не удалять без независимого git bundle.",
+  "branches": [
+    {
+      "name": "feat/specialized-panel-ui-v15",
+      "sha": "82a2a584a9ffc8bb013fd7dfdb734659206adff5",
+      "merged_pr": 28,
+      "squash_merge_sha": "fdc4fa2c5b8f4249a64656dacc50d2e9cac41fd1"
+    },
+    {
+      "name": "feat/starline-centered-metric-tiles-v0.6.6",
+      "sha": "33940024d8aee9d812fa051a5ad9b0a2d0d7470e",
+      "merged_pr": 50,
+      "squash_merge_sha": "9b9bebea864983385f7f79c3dad054744aa3c8e3"
+    },
+    {
+      "name": "feat/starline-split-summary-pages-v0.5.4",
+      "sha": "2e61839f5e84528919cb0f7ce841e9c95d65bf52",
+      "merged_pr": 34,
+      "squash_merge_sha": "f6bb14b8b16ec74f6ce66e6a643f3dcb8d2b2d66"
+    },
+    {
+      "name": "feat/starline-state-scenes-v0.5.5",
+      "sha": "3f7d6d8e017b391a8969519f46e49a9b2da63eba",
+      "merged_pr": 35,
+      "squash_merge_sha": "962dfcd369701757aaef0d207d6b3b5a99ed4177"
+    },
+    {
+      "name": "feat/unified-integration-icon-20260902",
+      "sha": "f4082e5f9dbc2273dbe7ce7816009d8bb4a6878b",
+      "merged_pr": 51,
+      "squash_merge_sha": "b993359db6ca3bf13b0f0d20d4497bbd00836487"
+    },
+    {
+      "name": "fix/a04-authoritative-security-quality",
+      "sha": "55d932806a2f00fedc3ee16e0ab71e003c12bf90",
+      "merged_pr": 57,
+      "squash_merge_sha": "63df0b166ce2c38998084bce57be7230caa21493"
+    },
+    {
+      "name": "fix/config-flow-handler-2026-8",
+      "sha": "cfa76c095ef39b5daf2f8c12bbb0d468e0b4b79d",
+      "merged_pr": 5,
+      "squash_merge_sha": "153185086bc3d8131fcd868d03ea246f7e27c1a2"
+    },
+    {
+      "name": "fix/discovery-user-info",
+      "sha": "8088b4198804cd403c820f5c9bcc6409a6d7992a",
+      "merged_pr": 6,
+      "squash_merge_sha": "02b7bdacaa74086fb732f20dc987573f85c0e326"
+    },
+    {
+      "name": "fix/hacs-topics-validation",
+      "sha": "d547614909cd099cf74d872a8d081ef6c8f156c3",
+      "merged_pr": 58,
+      "squash_merge_sha": "d079f0843a083b94d13e6dd1552fd2d1b7464ba9"
+    },
+    {
+      "name": "fix/handbrake-chip-layout-v2",
+      "sha": "6659ac6979e4dfe46c2f7d7600358e01b96b2c69",
+      "merged_pr": 12,
+      "squash_merge_sha": "102c7767190bee4700386e2e19c180760d248db2"
+    },
+    {
+      "name": "fix/history-parity-v045",
+      "sha": "dde6f326c385e3777bdace393277ae24a9cf4aaa",
+      "merged_pr": 29,
+      "squash_merge_sha": "3e35714df325d70599bf76c111735309736817f1"
+    },
+    {
+      "name": "fix/iphone-summary-target-0.4.1",
+      "sha": "57f99861d4d2c2b83a921f35ad27988c52d84224",
+      "merged_pr": 23,
+      "squash_merge_sha": "77574c0e5f921c1a8b283ee85283eef43f9affe3"
+    },
+    {
+      "name": "fix/photorealistic-mobile-summary",
+      "sha": "157e7acdbd7311b6a052ef98efc5f7af2b49ba01",
+      "merged_pr": 24,
+      "squash_merge_sha": "930065bea2b48a315f32faca35be21c1cd235710"
+    },
+    {
+      "name": "fix/security-alarm-priority-v053",
+      "sha": "f8d0cd30de7b1eeb5c2de249fc1bbb2193aec84c",
+      "merged_pr": 32,
+      "squash_merge_sha": "8aac384b636bbb466723ade41773cd5e1cd8bd40"
+    },
+    {
+      "name": "fix/starline-armed-state-and-height-v0.5.7",
+      "sha": "de9b766ab97fa087f4b67b15c19f428fdaa7b930",
+      "merged_pr": 37,
+      "squash_merge_sha": "582ee20431119e7060678d635af4d16ebe0b54cb"
+    },
+    {
+      "name": "fix/starline-blue-car-proportions-v0.6.3",
+      "sha": "cb3937615cdf9561d9ec4f28aac64a978a5d41b8",
+      "merged_pr": 46,
+      "squash_merge_sha": "5645ea22d429b26b9a9bfd879ceee0187c2b878b"
+    },
+    {
+      "name": "fix/starline-centered-live-security-v0.5.8",
+      "sha": "766d11b1fa402a05c94a2f6299bce035bb836160",
+      "merged_pr": 38,
+      "squash_merge_sha": "4a17d060ee956c4880f151190b04aac680f489b6"
+    },
+    {
+      "name": "fix/starline-grounded-security-dome-v0.5.9",
+      "sha": "6276523b60a7ad2e006d5bcdab8f8e4f86bc2b23",
+      "merged_pr": 40,
+      "squash_merge_sha": "a3690b2f14d183a8570e43671c78ee426d2c0c57"
+    },
+    {
+      "name": "fix/starline-live-ui-review",
+      "sha": "2f2bbcffd01bfd7eae9a0a03309e9f3217c40934",
+      "merged_pr": 10,
+      "squash_merge_sha": "31890c857adb9e2ce86cd279f0be6e5482d8e90b"
+    },
+    {
+      "name": "fix/starline-security-car-geometry-v0.5.6",
+      "sha": "28750c581776a4c417fa567ac134e4d46a692f88",
+      "merged_pr": 36,
+      "squash_merge_sha": "5378aaba88d72963fac3f058245796636bed102f"
+    },
+    {
+      "name": "fix/starline-security-dome-open-base-v0.5.10",
+      "sha": "70265b749d2847279bbd659e97e98b879811f3df",
+      "merged_pr": 42,
+      "squash_merge_sha": "54bfbf77075a4ca165d6ead9727cb8477dfe1a5a"
+    },
+    {
+      "name": "fix/starline-v3-telemetry-mapping",
+      "sha": "773c9ce09dfd84b35964548ed81f19c8fb723d1a",
+      "merged_pr": 3,
+      "squash_merge_sha": "4936b033becc36d12d6a496ec6cade9404ad2a95"
+    },
+    {
+      "name": "fix/starline-vehicle-geometry-v0.6.1",
+      "sha": "cca395a851c37bd8ba6611e303d4da742c4e531e",
+      "merged_pr": 45,
+      "squash_merge_sha": "67743022c870d07b8175d80056081137f3879423"
+    },
+    {
+      "name": "fix/starline-visible-geometry-layout-v0.6.5",
+      "sha": "fd8a7572578fd920a7d00d6c744f92c81f3adc2b",
+      "merged_pr": 48,
+      "squash_merge_sha": "d27ac853a08030322c2ea9c7bb6078bfec38e2a3"
+    },
+    {
+      "name": "fix/transform-canvas-v0-4-3",
+      "sha": "62c064e181e7ec9287ec8aedd417e373fc97fc1b",
+      "merged_pr": 25,
+      "squash_merge_sha": "f4ebcc187d322dd75993fd82f8cdb4ea5fb75845"
+    },
+    {
+      "name": "refactor/starline-ui-standard-v1.7-v0.6.0",
+      "sha": "eaac44776b83d3c06043ea2fdde3800fccb6f9b7",
+      "merged_pr": 43,
+      "squash_merge_sha": "a0a08ed35416cd62da7d75575fc064b2174f3a8c"
+    },
+    {
+      "name": "standards/nikas-v2.2",
+      "sha": "02a32671cafbe38e080a2c867eb081749724dc88",
+      "merged_pr": 54,
+      "squash_merge_sha": "94b36c32e145c7357582bada413c632f46af180e"
+    },
+    {
+      "name": "ui/compact-summary-v0-4-4",
+      "sha": "0fd51d1ad0a164e722a72ea8529be3ede36d7084",
+      "merged_pr": 26,
+      "squash_merge_sha": "5d72e4e20c3e38bf78e89e6e17224f9c170b0834"
+    },
+    {
+      "name": "ui/lider-title-plaque-v1.8",
+      "sha": "71a6473de3f25ae4232e32df5915706ec01f1693",
+      "merged_pr": 44,
+      "squash_merge_sha": "b901285b83241995727a0b6e8cabbfb5a46c468e"
+    },
+    {
+      "name": "ui/summary-event-layout-v052",
+      "sha": "bbf1553813946ed65d9da75470d696c226008588",
+      "merged_pr": 30,
+      "squash_merge_sha": "394e82a62e3baa17215488b0cdd6b715e585328c"
+    },
+    {
+      "name": "ui/summary-scene-security-v053",
+      "sha": "371c4a9a5d4282acf79bbfe4f10bc87a68f8ee53",
+      "merged_pr": 31,
+      "squash_merge_sha": "755fc807d4d5f51e0d63f545e16b5d3a508661ce"
+    },
+    {
+      "name": "chore/nikas-brand-refresh-20260902-v2",
+      "sha": "021df6a0eef94bfcb12a488add8d53ae17be891a",
+      "merged_pr": 53,
+      "squash_merge_sha": "256d9babf9345be5e63f3ba3838fbbfa93a55b04"
+    },
+    {
+      "name": "codex/fleet-maintenance-20260914",
+      "sha": "913d08d22700e1cd9cb1722c6d4aa9cdfd5d7be2",
+      "merged_pr": 61,
+      "squash_merge_sha": "6fe4277404447e476f7ed7a95e376de0a8f5e26e"
+    },
+    {
+      "name": "codex/hierarchical-title-navigation",
+      "sha": "dd7624a974e4d883aefe1365d83d4226b9680da7",
+      "merged_pr": 60,
+      "squash_merge_sha": "1b7e819833d210f95b5f1bb40f29c3d20693344f"
+    },
+    {
+      "name": "codex/nikas-ci-gate-v1",
+      "sha": "7faaf30159e7c1bb899fb3d17a33f0e7cd2b0f12",
+      "merged_pr": 55,
+      "squash_merge_sha": "f768c15c0b1097bb68ad9e96b473472518b95309"
+    },
+    {
+      "name": "codex/panel-lifecycle-before-cloud",
+      "sha": "f984bf1ad3fa9c1b928ff1cfba61fbbc2a24e970",
+      "merged_pr": 56,
+      "squash_merge_sha": "08c4c4b30aa1c32b9ff2bd3af62fb8e42f36cee2"
+    },
+    {
+      "name": "codex/pin-standard-documents-20260913",
+      "sha": "a353a6e6fd5889e4357c43bb4b1dac7c7fc0a7b5",
+      "merged_pr": 59,
+      "squash_merge_sha": "5f4496280d8a23b8761972ddc60ffb08cd056062"
+    },
+    {
+      "name": "docs/commit-based-updates",
+      "sha": "18dbc349a1d351fac340d7c8cd1c98e33d1e4d3f",
+      "merged_pr": 4,
+      "squash_merge_sha": "174c69e5ab2d6f9549df49650f0230f790700eb8"
+    },
+    {
+      "name": "docs/specialized-panel-shell-v1",
+      "sha": "b0898eacd64b812a16f515502e3f29bc2443798a",
+      "merged_pr": 17,
+      "squash_merge_sha": "8297f05c1dcb48888ba39a7c8b86274034d7cb13"
+    },
+    {
+      "name": "docs/specialized-panel-shell-v1-1",
+      "sha": "f60c3ae7babf7e390248e2621c0d345fb6c95f6b",
+      "merged_pr": 18,
+      "squash_merge_sha": "04185eb8ece1773ec6678c7cde09357f2d2236f4"
+    },
+    {
+      "name": "docs/specialized-panel-standard-v1-5",
+      "sha": "efeab1082cce28a96b8c460f0b06f9652686c389",
+      "merged_pr": 27,
+      "squash_merge_sha": "76b3db56293df4ebd4dd1e1e42c2b594d0ebaba0"
+    },
+    {
+      "name": "docs/specialized-panel-standard-v12",
+      "sha": "ef36a0109607f9d75371d07f99e75fa6123a2819",
+      "merged_pr": 19,
+      "squash_merge_sha": "b954817efa5a7a1e0555671c476c58f6a1f6f817"
+    },
+    {
+      "name": "feat/core-starline-panel-bridge",
+      "sha": "865209e0068d8ce293ffab9529de1d944dcb1709",
+      "merged_pr": 8,
+      "squash_merge_sha": "9475cb71f731a796552c5ad8d119427d17adf9f4"
+    },
+    {
+      "name": "feat/dual-car-summary-0.4.0",
+      "sha": "2533f9ab1cbc7f91bb33cb8a5db79a0bd5af9f99",
+      "merged_pr": 22,
+      "squash_merge_sha": "84d4ae9f1b957dec0bc04d655121beaf20891300"
+    },
+    {
+      "name": "feat/mobile-header-ups-switcher-v4",
+      "sha": "1ae3ba07fab8ac253eefe06281de16f5665216fd",
+      "merged_pr": 14,
+      "squash_merge_sha": "12430e6d094cf1f305f8a426c79ac1a177a07d87"
+    },
+    {
+      "name": "feat/mobile-status-compact-v3",
+      "sha": "10d8cf78667370f06e6ba435c8e929d9b87d0c03",
+      "merged_pr": 13,
+      "squash_merge_sha": "5e304dd341c6b1cf1e8594ba81c83c653ef9d1a0"
+    },
+    {
+      "name": "feat/panel-zoom-0.3.3",
+      "sha": "8f8f4d832e012d3f99cf575fe2f3f07a744787ca",
+      "merged_pr": 16,
+      "squash_merge_sha": "b1beafc2ec1b9fd0991c38c5ad61fa01a37aa20c"
+    }
+  ]
+}
