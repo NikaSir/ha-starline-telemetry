@@ -44,7 +44,7 @@ In core-bridge mode, the request reuses the active core StarLine SLNet session i
 
 ## Current baseline
 
-This branch targets integration and panel version `0.7.0-beta010`.
+This branch targets integration and panel version `0.7.0-beta011`.
 
 Platforms:
 
@@ -70,7 +70,7 @@ Discrete telemetry keeps three states: explicit `true`, explicit `false` and unk
 
 ## Update model
 
-`main` contains the source accepted through pull requests. The latest published versioned snapshot is the [`0.7.0-beta010` GitHub prerelease](https://github.com/NikaSir/ha-starline-telemetry/releases/tag/0.7.0-beta010). Its tag identifies the source included in that download. For changes merged after publication, such as the Marketplace icon refresh, select the default branch if it is offered by the HACS version selector.
+`main` contains the source accepted through pull requests. The latest published versioned snapshot is the [`0.7.0-beta010` GitHub prerelease](https://github.com/NikaSir/ha-starline-telemetry/releases/tag/0.7.0-beta010). Its tag identifies the source included in that download. The beta011 candidate packages the previously merged Marketplace icon refresh under a new immutable version. It is not available for installation until CI passes and its GitHub prerelease has been published.
 
 Restart Home Assistant after downloading a changed custom component. See the [update policy](docs/UPDATE_POLICY.md) and [release policy](docs/RELEASES.md) for the download and acceptance steps.
 

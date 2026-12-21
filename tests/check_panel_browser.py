@@ -63,7 +63,7 @@ MOUNT = """() => {
   window.host = document.body.appendChild(document.createElement('div'));
   host.id = 'host';
   window.panel = document.createElement('starline-app-panel');
-  panel.panel = {config:{entry_id:'test', integration_version:'0.7.0-beta010'}};
+  panel.panel = {config:{entry_id:'test', integration_version:'0.7.0-beta011'}};
   window.root = panel.shadowRoot;
   const style = document.createElement('style');
   style.textContent = 'ha-icon{display:inline-block;width:var(--mdc-icon-size,24px);height:var(--mdc-icon-size,24px);background:currentColor;border-radius:20%;mask:radial-gradient(circle, #000 38%, transparent 42%)}';

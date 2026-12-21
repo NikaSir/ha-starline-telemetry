@@ -1,8 +1,13 @@
 # Changelog
 
-Current branch version is [`0.7.0-beta010`](custom_components/starline_telemetry/manifest.json).
+Current branch version is [`0.7.0-beta011`](custom_components/starline_telemetry/manifest.json).
 
 Existing version-specific notes remain under [`docs/`](docs/) and earlier project history remains in Git history; neither is reconstructed here.
+
+## 0.7.0-beta011
+
+- Package the previously merged Marketplace icon refresh in an immutable HACS prerelease; preserve beta010 for rollback.
+- Offer published versioned releases instead of the default development branch. Telemetry behavior is unchanged.
 
 ## 0.7.0-beta010
 
